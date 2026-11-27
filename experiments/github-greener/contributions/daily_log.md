@@ -925,3 +925,9 @@ _Logged at 2026-11-15 10:59:13 UTC_
 > Write tests before fixing bugs to prevent regressions.
 
 _Logged at 2026-11-20 21:16:44 UTC_
+
+## 2026-11-27
+
+> Design for observability: metrics, logs, and traces.
+
+_Logged at 2026-11-27 10:39:10 UTC_
