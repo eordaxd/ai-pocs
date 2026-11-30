@@ -931,3 +931,9 @@ _Logged at 2026-11-20 21:16:44 UTC_
 > Design for observability: metrics, logs, and traces.
 
 _Logged at 2026-11-27 10:39:10 UTC_
+
+## 2026-11-30
+
+> Use meaningful variable names — future you will thank you.
+
+_Logged at 2026-11-30 20:35:29 UTC_
