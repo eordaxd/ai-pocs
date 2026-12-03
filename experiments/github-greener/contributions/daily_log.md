@@ -937,3 +937,9 @@ _Logged at 2026-11-27 10:39:10 UTC_
 > Use meaningful variable names — future you will thank you.
 
 _Logged at 2026-11-30 20:35:29 UTC_
+
+## 2026-12-03
+
+> Document the 'why', not the 'what' — the code shows the what.
+
+_Logged at 2026-12-03 12:43:19 UTC_
