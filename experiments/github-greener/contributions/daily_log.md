@@ -943,3 +943,9 @@ _Logged at 2026-11-30 20:35:29 UTC_
 > Document the 'why', not the 'what' — the code shows the what.
 
 _Logged at 2026-12-03 12:43:19 UTC_
+
+## 2026-12-09
+
+> Read other people's code to expand your toolkit.
+
+_Logged at 2026-12-09 12:46:56 UTC_
