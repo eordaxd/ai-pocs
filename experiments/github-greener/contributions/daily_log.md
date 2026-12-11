@@ -949,3 +949,9 @@ _Logged at 2026-12-03 12:43:19 UTC_
 > Read other people's code to expand your toolkit.
 
 _Logged at 2026-12-09 12:46:56 UTC_
+
+## 2026-12-11
+
+> Code reviews are a learning opportunity, not a gatekeeping exercise.
+
+_Logged at 2026-12-11 21:06:22 UTC_
