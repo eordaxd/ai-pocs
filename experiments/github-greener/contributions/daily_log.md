@@ -955,3 +955,9 @@ _Logged at 2026-12-09 12:46:56 UTC_
 > Code reviews are a learning opportunity, not a gatekeeping exercise.
 
 _Logged at 2026-12-11 21:06:22 UTC_
+
+## 2026-12-17
+
+> Learn one new keyboard shortcut every week.
+
+_Logged at 2026-12-17 13:07:10 UTC_
