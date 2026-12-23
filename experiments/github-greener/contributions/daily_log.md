@@ -961,3 +961,9 @@ _Logged at 2026-12-11 21:06:22 UTC_
 > Learn one new keyboard shortcut every week.
 
 _Logged at 2026-12-17 13:07:10 UTC_
+
+## 2026-12-23
+
+> Code reviews are a learning opportunity, not a gatekeeping exercise.
+
+_Logged at 2026-12-23 02:23:19 UTC_
