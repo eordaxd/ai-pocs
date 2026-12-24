@@ -967,3 +967,9 @@ _Logged at 2026-12-17 13:07:10 UTC_
 > Code reviews are a learning opportunity, not a gatekeeping exercise.
 
 _Logged at 2026-12-23 02:23:19 UTC_
+
+## 2026-12-24
+
+> Continuous integration catches problems while context is fresh.
+
+_Logged at 2026-12-24 11:10:04 UTC_
